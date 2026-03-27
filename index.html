@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARTPASS Prototype</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="phone-shell">
+      <header class="status-row">
+        <div class="status-time">10:22</div>
+        <div class="status-icons" aria-hidden="true">
+          <span class="status-icon signal-icon">
+            <svg viewBox="0 0 18 12" fill="none">
+              <rect x="1" y="8" width="2" height="3" rx="1" fill="currentColor"></rect>
+              <rect x="5" y="6" width="2" height="5" rx="1" fill="currentColor"></rect>
+              <rect x="9" y="4" width="2" height="7" rx="1" fill="currentColor"></rect>
+              <rect x="13" y="2" width="2" height="9" rx="1" fill="currentColor"></rect>
+            </svg>
+          </span>
+          <span class="status-icon wifi-icon">
+            <svg viewBox="0 0 18 12" fill="none">
+              <path d="M1.25 4C5.1 0.55 12.9 0.55 16.75 4" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"></path>
+              <path d="M4.6 7C7.2 4.7 10.8 4.7 13.4 7" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"></path>
+              <circle cx="9" cy="9.6" r="1.15" fill="currentColor"></circle>
+            </svg>
+          </span>
+          <span class="status-icon battery-icon">
+            <svg viewBox="0 0 27 13" fill="none">
+              <rect x="1" y="1.5" width="22" height="10" rx="2.7" stroke="currentColor" stroke-width="1.5"></rect>
+              <rect x="3.2" y="3.7" width="16.8" height="5.6" rx="1.5" fill="currentColor"></rect>
+              <rect x="24.2" y="4.1" width="1.8" height="4.8" rx="0.9" fill="currentColor"></rect>
+            </svg>
+          </span>
+        </div>
+      </header>
+
+      <main id="app" class="app"></main>
+
+      <nav class="bottom-nav" id="bottomNav"></nav>
+    </div>
+
+    <template id="screen-home">
+      <section class="screen scrollable fade-in" id="homeScreen">
+        <div class="home-topbar home-topbar-simple">
+          <img class="brand-logo" src="./ArtPass-logo.png" alt="ArtPass" />
+        </div>
+
+        <div class="hero-card home-hero" style="background-image:url('https://kunstareal.de/fileadmin/user_upload/Nr._1481s_Museum_Brandhorst_Foto_Werner_Boehm.jpg')">
+          <div class="overlay"></div>
+          <div class="hero-content">
+            <h1>Find your way through contemporary art in Munich.</h1>
+            <p>Curated exhibitions, museum events, and a cultural concierge for your week.</p>
+          </div>
+        </div>
+
+        <section>
+          <div class="section-row">
+            <h2>Today</h2>
+            <button class="link-btn" data-action="open-screen" data-screen="discover">See all</button>
+          </div>
+          <div id="todayShelf" class="list-cards"></div>
+        </section>
+
+        <section>
+          <div class="section-row">
+            <h2>This week</h2>
+            <button class="link-btn" data-action="open-screen" data-screen="discover">See all</button>
+          </div>
+          <div id="weekShelf" class="list-cards"></div>
+        </section>
+
+        <section>
+          <div class="section-row">
+            <h2>For you</h2>
+            <button class="link-btn" data-action="open-screen" data-screen="discover">See all</button>
+          </div>
+          <div id="forYouShelf" class="list-cards"></div>
+        </section>
+      </section>
+    </template>
+
+    <template id="screen-discover">
+      <section class="screen scrollable fade-in">
+        <h1 class="title">Explore</h1>
+        <p class="muted discover-subtitle">Search exhibitions, institutions, artists, and events.</p>
+
+        <div class="search-wrap">
+          <input id="discoverSearch" placeholder="Search exhibitions, institutions, artists..." />
+        </div>
+
+        <div id="discoverQuickControls" class="discover-quick-controls"></div>
+
+        <div id="discoverFilterPanel" class="filter-panel hidden">
+          <div class="filter-group">
+            <div class="filter-label">Type</div>
+            <div class="chips" id="discoverFilters"></div>
+          </div>
+          <div class="filter-group">
+            <div class="filter-label">Date</div>
+            <div class="chips" id="discoverDateFilters"></div>
+          </div>
+        </div>
+
+        <div id="discoverStateMeta" class="discover-state-meta"></div>
+        <div id="discoverEmpty" class="discover-empty"></div>
+        <div id="discoverList" class="list-cards"></div>
+        <div id="discoverMap" class="list-cards hidden"></div>
+      </section>
+    </template>
+
+    <template id="screen-calendar">
+      <section class="screen scrollable fade-in upcoming-screen">
+        <h1 class="title">Upcoming</h1>
+        <p class="muted upcoming-subtitle">Your booked events and visits in one place.</p>
+
+        <div id="upcomingEmptyState" class="hidden"></div>
+
+        <div id="upcomingContent">
+          <section class="upcoming-next-up">
+            <div class="section-head">
+              <h2>Next up</h2>
+            </div>
+            <div id="nextUpCard"></div>
+          </section>
+
+          <section class="upcoming-stats-wrap">
+            <div id="upcomingStats" class="upcoming-stats"></div>
+          </section>
+
+          <section class="upcoming-strip-wrap">
+            <div class="section-head">
+              <h2>Agenda</h2>
+            </div>
+            <div id="upcomingDateStrip" class="date-strip"></div>
+          </section>
+
+          <section class="upcoming-list-section">
+            <div class="section-head">
+              <h2>This week</h2>
+            </div>
+            <div id="upcomingThisWeek" class="booking-list"></div>
+          </section>
+
+          <section class="upcoming-list-section">
+            <div class="section-head">
+              <h2>Later</h2>
+            </div>
+            <div id="upcomingLater" class="booking-list"></div>
+          </section>
+        </div>
+      </section>
+    </template>
+
+    <template id="screen-community">
+      <section class="screen scrollable fade-in">
+        <h1 class="title">Community</h1>
+
+        <div class="segmented" id="communityTabs">
+          <button class="seg active" data-community-tab="company">My Company</button>
+          <button class="seg" data-community-tab="messages">Messages</button>
+        </div>
+
+        <div id="communityCompanyPanel">
+          <section class="panel">
+            <h3>Colleagues attending</h3>
+            <p class="muted">See where your colleagues are going this week.</p>
+            <div id="companyEvents" class="list-cards compact"></div>
+          </section>
+        </div>
+
+        <div id="communityMessagesPanel" class="hidden">
+          <article class="empty-state">
+            <div class="empty-icon">✉</div>
+            <h3>No active conversations.</h3>
+            <p class="muted">Join events through art and start chatting with people you want to connect with.</p>
+            <button data-action="open-screen" data-screen="discover">Discover events</button>
+          </article>
+        </div>
+      </section>
+    </template>
+
+    <template id="screen-profile">
+      <section class="screen scrollable fade-in profile-screen">
+        <div class="profile-header-clean">
+          <div class="profile-avatar-wrap profile-avatar-clean">
+            <img class="avatar-lg-img profile-avatar-large" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=80" alt="Profile photo" />
+          </div>
+          <h1 class="title profile-name profile-name-centered">Luciano Radicce</h1>
+          <p class="profile-company-line">BMW Group</p>
+          <p class="muted profile-membership-line">Corporate Cultural Membership</p>
+        </div>
+
+        <button class="ghost profile-pass-inline-btn" data-action="toggle-profile-pass">Show membership pass</button>
+
+        <div id="profilePassSheet" class="profile-pass-sheet hidden">
+          <article class="profile-pass-modal">
+            <div class="pass-top">
+              <span>ArtPass</span>
+              <span>BMW Group</span>
+            </div>
+            <div class="pass-meta">
+              <div>Corporate Cultural Membership</div>
+              <div>Valid until Dec 2026</div>
+            </div>
+            <div class="profile-pass-qr" aria-hidden="true"></div>
+            <button class="ghost" data-action="toggle-profile-pass">Hide pass</button>
+          </article>
+        </div>
+
+        <div id="profileRowList" class="profile-row-list"></div>
+
+        <section class="profile-about-minimal">
+          <h2>About you</h2>
+          <p>Creative Strategy at BMW Group</p>
+          <p>Munich</p>
+          <p>Interested in contemporary art, installations, film, and artist talks.</p>
+        </section>
+      </section>
+    </template>
+
+    <template id="screen-settings">
+      <section class="screen scrollable fade-in">
+        <button class="icon-btn back" data-action="back">←</button>
+
+        <div class="about-head">
+          <div class="eyebrow">SETTINGS</div>
+          <h1 class="title">Settings</h1>
+          <p class="muted">Language, privacy, calendar sync, and account preferences for your ArtPass membership.</p>
+        </div>
+
+        <div class="list-cards settings-stack">
+          <article class="item settings-card">
+            <strong>Language</strong>
+            <div id="languageOptions" class="chips"></div>
+            <p class="small">Choose the language for the app experience.</p>
+          </article>
+
+          <article class="item settings-card">
+            <strong>Privacy</strong>
+            <div id="attendanceVisibilityOptions" class="chips"></div>
+            <p class="small">Control who can see your attendance when you book events.</p>
+          </article>
+
+          <div id="settingsRows" class="settings-rows"></div>
+
+          <button class="settings-logout-btn">Log out</button>
+        </div>
+      </section>
+    </template>
+
+    <template id="screen-admin">
+      <section class="screen scrollable fade-in">
+        <button class="icon-btn back" data-action="back">←</button>
+
+        <h1 class="title">Corporate Admin</h1>
+        <p class="muted">Cultural engagement as a corporate benefit.</p>
+
+        <section class="stat-grid" id="adminStats"></section>
+
+        <section class="panel">
+          <h3>Engagement summary</h3>
+          <div class="list-cards compact">
+            <article class="item">
+              <strong>Top institutions</strong>
+              <p class="small">Haus der Kunst · Museum Brandhorst · Lenbachhaus</p>
+            </article>
+            <article class="item">
+              <strong>Most joined formats</strong>
+              <p class="small">Openings, artist talks, and guided tours.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </template>
+
+    <template id="screen-event-detail">
+      <section class="screen detail-screen fade-in">
+        <button class="icon-btn back" data-action="back">←</button>
+        <div class="detail-hero" id="detailHero">
+          <div class="detail-hero-overlay"></div>
+          <div class="detail-hero-copy">
+            <div id="detailTypeChip" class="detail-type-chip"></div>
+            <h1 id="detailTitle" class="title"></h1>
+            <div class="detail-meta-block">
+              <p id="detailMetaVenue" class="detail-meta detail-meta-venue"></p>
+              <p id="detailMetaInfo" class="detail-meta detail-meta-info"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-body">
+          <div class="tabs" id="detailTabs">
+            <span class="tab-indicator" aria-hidden="true"></span>
+            <button data-tab="overview" class="active">Overview</button>
+            <button data-tab="ai">AI Guide</button>
+            <button data-tab="audio">Audio</button>
+          </div>
+
+          <div id="tab-overview" class="tab-content"></div>
+
+          <div id="tab-ai" class="tab-content hidden">
+            <section class="ai-guide-panel">
+              <div class="ai-guide-head">
+                <h2 class="detail-section-title">AI Guide</h2>
+                <p class="small detail-panel-note">Ask anything about this exhibition.</p>
+              </div>
+
+              <div id="chatPrompts" class="chat-prompts"></div>
+
+              <div id="chatLog" class="chat-log"></div>
+
+              <form id="chatForm" class="chat-composer">
+                <div id="voiceGuideStatus" class="chat-voice-state hidden"></div>
+                <div class="chat-composer-shell">
+                  <button type="button" class="voice-btn" id="voiceToggleBtn" data-action="toggle-voice-guide" aria-label="Start voice input"></button>
+                  <input id="chatInput" placeholder="Ask about the exhibition, artists, context, or your visit" />
+                  <button type="submit" class="send-btn" aria-label="Send message"></button>
+                </div>
+              </form>
+            </section>
+          </div>
+
+          <div id="tab-audio" class="tab-content hidden">
+            <div class="audio-card detail-module">
+              <div id="audioTitle" class="audio-title"></div>
+              <p id="audioDescription" class="muted audio-description"></p>
+              <div id="audioVoices" class="muted audio-meta"></div>
+              <div class="audio-topics">
+                <div class="audio-topics-label">Topics</div>
+                <div id="audioTopics" class="audio-topic-list"></div>
+              </div>
+              <audio id="audioPlayer" controls preload="none">
+                <source src="https://cdn.pixabay.com/download/audio/2022/03/10/audio_1644620c62.mp3?filename=documentary-piano-112191.mp3" type="audio/mp3" />
+              </audio>
+            </div>
+          </div>
+        </div>
+
+        <div id="detailCtaBar" class="detail-cta-bar"></div>
+      </section>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

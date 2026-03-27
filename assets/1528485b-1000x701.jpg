@@ -1,0 +1,763 @@
+<!doctype html>
+<html dir="ltr" lang="en-US" class="no-js group/root" x-data="Root" x-bind="bindings.root">
+
+<head>
+
+    
+<!--
+
+	🎨 by https://www.parat.cc	🛠 by https://rassohilber.com
+
+-->
+
+<script>
+    const credits = ["🎨 by https:\/\/www.parat.cc\r","🛠 by https:\/\/rassohilber.com"];
+    credits.forEach(line => console.log(`%c${line}`, 'font-size:13px'));
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="theme-color" content="#fff">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="msapplication-tap-highlight" content="no">
+
+    <!-- Head:start -->
+    <title>Page not found &#8211; Contemporary Art Calendar Munich </title>
+<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+<!-- SEO: Start -->
+<meta property="og:title" content="Page not found &#8211; Contemporary Art Calendar Munich ">
+<meta name="description" content="Contemporary art Munich Openings Culture Museum Galleries artist run spaces events openings guided tours visual arts
+Zeitgenössische kunst galerien museum projekträume eröffnungen veranstaltungen kalender führungen lesungen performances">
+<meta property="og:description" content="Contemporary art Munich Openings Culture Museum Galleries artist run spaces events openings guided tours visual arts
+Zeitgenössische kunst galerien museum projekträume eröffnungen veranstaltungen kalender führungen lesungen performances">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://filter-munich.com/content/uploads/kulturdaten/2026/02/1528485b-1000x701.jpg">
+<meta property="og:site_name" content="Contemporary Art Calendar Munich ">
+<meta property="og:image" content="https://filter-munich.com/content/uploads/2024/06/filter-og-image-default-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- SEO: End -->
+
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='safe-svg-svg-icon-style-inline-css' type='text/css'>
+.safe-svg-cover{text-align:center}.safe-svg-cover .safe-svg-inside{display:inline-block;max-width:100%}.safe-svg-cover svg{fill:currentColor;height:100%;max-height:100%;max-width:100%;width:100%}
+
+</style>
+<link rel='stylesheet' id='screen-css' href='https://filter-munich.com/content/themes/site/assets/frontend.css?v=e9591270' type='text/css' media='all' />
+<link rel='stylesheet' id='print-css' href='https://filter-munich.com/content/themes/site/assets/print.css?v=938ead7e' type='text/css' media='print' />
+<script type="text/javascript" id="frontend-js-extra">
+/* <![CDATA[ */
+var GLOBALS = {"homeURL":"https:\/\/filter-munich.com\/","booleans":{"isLoggedIn":false,"isDev":false,"currentUserCanUseCookies":false},"rest":{"root":"https:\/\/filter-munich.com\/wp-json\/","nonce":"218fd1a266","endpoints":{"search":"https:\/\/filter-munich.com\/wp-json\/rah\/v1\/search\/","options":"https:\/\/filter-munich.com\/wp-json\/rah\/v1\/options\/","locations":"https:\/\/filter-munich.com\/wp-json\/rah\/v1\/locations\/"}},"locale":"en-US","latestImportDateTime":"2026-03-27 14:43:01"};
+/* ]]> */
+</script>
+<script id="frontend" defer src="https://filter-munich.com/content/themes/site/assets/frontend.js?v=1603a269"></script>
+<link rel="icon" href="https://filter-munich.com/content/themes/site/assets/static/favicon.ico?v=1979f51a" sizes="any">
+<link rel="icon" href="https://filter-munich.com/content/themes/site/assets/static/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://filter-munich.com/content/themes/site/assets/static/apple-touch-icon-180x180.png?v=18179396">
+<link rel="manifest" href="https://filter-munich.com/content/themes/site/assets/static/manifest.webmanifest?v=046915a1" crossorigin="use-credentials">
+
+
+<!-- Preload Tags: Start -->
+<link rel="preload" href="https://filter-munich.com/content/themes/site/assets/KMR-Waldenburg-Normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Preload Tags: End -->
+
+<link rel="icon" href="https://filter-munich.com/content/themes/site/assets/static/favicon.ico" sizes="32x32" />
+<link rel="icon" href="https://filter-munich.com/content/themes/site/assets/static/favicon.ico" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://filter-munich.com/content/themes/site/assets/static/favicon.ico" />
+<meta name="msapplication-TileImage" content="https://filter-munich.com/content/themes/site/assets/static/favicon.ico" />
+    <!-- Head:end -->
+
+    
+    <script>
+        document.documentElement.classList.replace('no-js', 'js')
+    </script>
+
+</head>
+
+<body class="error404 wp-theme-site" x-ref="body" x-bind="bindings.body">
+
+    <script>
+	function getVhUnit() {
+		return window.innerHeight * 0.01;
+	}
+	function setVhUnit() {
+		document.documentElement.style.setProperty('--vh', getVhUnit() + 'px');
+	}
+	setVhUnit();
+	window.addEventListener('resize', setVhUnit);
+
+	function setScrollbarWidth() {
+		// Creating invisible container
+		const outer = document.createElement('div');
+		outer.style.visibility = 'hidden';
+		outer.style.overflow = 'scroll'; // forcing scrollbar to appear
+		outer.style.msOverflowStyle = 'scrollbar'; // needed for WinJS apps
+		document.body.appendChild(outer);
+
+		// Creating inner element and placing it in the container
+		const inner = document.createElement('div');
+		outer.appendChild(inner);
+
+		// Calculating difference between container's full width and the child width
+		const scrollbarWidth = (outer.offsetWidth - inner.offsetWidth);
+
+		document.documentElement.style.setProperty('--scrollbar-size', scrollbarWidth + 'px');
+
+		// Removing temporary elements from the DOM
+		outer.remove();
+	}
+	setScrollbarWidth();
+</script>
+
+    <div  id="container" x-cloak="visibility" x-ref="container">
+
+        <div  id="page" class="swup-transition-main" x-data="Page" x-bind="bindings">
+
+            <div class="main min-h-[100dvh]">
+                
+
+<div  id="detail" class="fixed inset-0 top-14 xl:top-0 z-30 xl:left-1/2 overflow-y-auto overflow-x-hidden overscroll-contain bg-white swup-transition-detail :class" data-swup-scroll-container>
+
+    <main  class="flex-none flex flex-col min-h-full">
+
+        <div  class="header detail_header">
+
+            <div  class="grid gap-0.5 hidden xl:block">
+                
+<h1>Page not found</h1>
+
+            </div>
+
+            <button  type="button" class="hidden" data-close-detail>
+                <i x-feather:x></i>
+            </button>
+            <a  class="hidden xl:block absolute right-1" data-swup-link-to-fragment="#archive-list">
+                <i x-feather:x></i>
+            </a>
+        </div>
+
+        
+
+<div  class="flex-1 grid place-content-center">
+
+    <div  class="relative center-optical max-w-96 flex flex-col gap-4 text-center justify-center items-center">
+
+        <div  class="cards" x-data="Cards" aria-hidden="true">
+
+            <span  class="card" style="--color: #FCBA7D;"></span>
+            <span  class="card" style="--color: #7D82FD;"></span>
+            <span  class="card" style="--color: #7DFD82;"></span>
+            <span  class="card" style="--color: #FC7D7D;"></span>
+            <span  class="card" style="--color: #E7E7E7;"></span>
+            <span  class="card" style="--color: #FC7DF7;"></span>
+            <span  class="card" style="--color: #E6E67D;"></span>
+            <span  class="card" style="--color: #C4FDF6;"></span>
+            <span  class="card" style="--color: #CCFC7D;"></span>
+            <span  class="card" style="--color: #B47DEA;"></span>
+            <span  class="card" style="--color: #FC7DAB;"></span>
+    
+</div>
+
+        <p>This page doesn't exist anymore.</p>
+
+        <a  class="button-small" href="https://filter-munich.com" data-no-swup>
+            Take me to the front page
+        </a>
+
+    </div>
+
+</div>
+
+    </main>
+
+    
+</div>
+
+<div  class="main flex flex-col bg-white min-h-[100dvh] xl:w-1/2">
+
+    
+
+<div  class="sections-nav p-2 xl:py-3 flex items-start fixed bottom-4 left-0 w-full z-20 xl:top-0 xl:bottom-auto xl:w-1/2 transition-opacity pointer-events-none" :class="{&#039;opacity-0&#039;: showFilterNav || showMetaNav || isDetailOnMobile}">
+    <!-- provides a way to consistently style space around .header elements and .sections-nav -->
+    <div  aria-hidden class="opacity-0">
+            spacer
+    </div>
+    <nav  x-data="SectionsNav" x-bind="bindings" x-cloak="visibility" class="nav xl:text-sm absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gray rounded-xl">
+        <i  x-ref="indicator" aria-hidden class="h-full w-0 absolute bg-black rounded-xl left-0 top-0"></i>
+        <ul  x-ref="links" class="flex text-white mix-blend-difference justify-center">
+                            <li><a data-post-type="event" data-active class="pointer-events-auto h-10 xl:h-8 grid px-3 rounded-xl place-content-center" href="https://filter-munich.com/calendar/">Calendar</a></li>
+                            <li><a data-post-type="exhibition" class="pointer-events-auto h-10 xl:h-8 grid px-3 rounded-xl place-content-center" href="https://filter-munich.com/exhibitions/">Exhibitions</a></li>
+                            <li><a data-post-type="location" class="pointer-events-auto h-10 xl:h-8 grid px-3 rounded-xl place-content-center" href="https://filter-munich.com/map/">Map</a></li>
+                    </ul>
+    </nav>
+</div>
+
+    <div class="header">
+        
+<!-- toggle:filter-nav -->
+
+    <button  id="filter-toggle" type="button" x-on:click="toggleFilterNav" class="cursor-pointer flex gap-1.5 items-center">
+        Filter <span  class="relative bg-gray rounded-md px-[0.3rem] h-[1.2rem] flex items-center" aria-hidden="true">
+    <span  x-text="dots.textContent" x-cloak="visibility" class="absolute h-2.5 leading-[0] top-[0.34em]"></span>
+    <span  class="invisible">...</span>
+</span>
+    </button>
+
+
+        <!-- open the meta-nav -->
+        <button  type="button" x-on:click="toggleMetaNav" aria-controls="meta-nav" class="absolute right-2" x-transition.opacity x-show="!isDetailOnMobile" style="display: none;">
+            Info
+        </button>
+
+        <!-- closes details on mobile -->
+        <a  data-swup-link-to-fragment="#archive-list" href="/calendar/" class="absolute right-1.5" x-transition.opacity x-show="isDetailOnMobile" style="display: none;">
+            <i x-feather:x></i>
+        </a>
+    </div>
+
+
+    
+<nav  x-show="showFilterNav" x-transition:enter.opacity x-transition:leave.opacity.duration.150ms x-trap.noscroll.inert="showFilterNav" x-on:keydown.escape.window="showFilterNav = false" x-effect="showFilterNav &amp;&amp; $nextTick(() =&gt; { $el.scrollTop = 0 })" class="fixed inset-0 xl:right-[50%] bg-white z-30 flex flex-col overflow-y-auto" style="display: none;">
+
+    <div  id="filter-nav">
+
+        <div  id="filter-nav_header" class="header">
+            <div  class="cursor-pointer flex gap-1.5 items-center" x-on:click="toggleFilterNav">
+                Filter Calendar            </div>
+            <button class="absolute right-2" x-on:click="toggleFilterNav"><i x-feather:x></i>
+</button>
+        </div>
+
+        <div  x-show="showFilterNav" x-transition>
+
+            <form  action="https://filter-munich.com/calendar/" data-swup-form class="padded grid sm:grid-cols-2 gap-1" novalidate>
+
+                
+                    
+
+    <label  for="filter-opening" data-focus-id="filter-opening" class="button-large" style="--color: #3f3fff;" x-data="FilterInput({&quot;id&quot;:&quot;filter-opening&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Opening&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;opening&quot;,&quot;color&quot;:&quot;#3f3fff&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-opening" class="peer sr-only" value="opening" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Opening        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=opening" tabindex="-1"></a>
+    </label>
+
+
+    <label  for="filter-finissage" data-focus-id="filter-finissage" class="button-large" style="--color: #ff4500;" x-data="FilterInput({&quot;id&quot;:&quot;filter-finissage&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Finissage&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;finissage&quot;,&quot;color&quot;:&quot;#ff4500&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-finissage" class="peer sr-only" value="finissage" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Finissage        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=finissage" tabindex="-1"></a>
+    </label>
+
+
+    <label  for="filter-artist-talk" data-focus-id="filter-artist-talk" class="button-large" style="--color: #ffff00;" x-data="FilterInput({&quot;id&quot;:&quot;filter-artist-talk&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Artist Talk&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;artist-talk&quot;,&quot;color&quot;:&quot;#ffff00&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-artist-talk" class="peer sr-only" value="artist-talk" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Artist Talk        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=artist-talk" tabindex="-1"></a>
+    </label>
+
+
+    <label  for="filter-lecture" data-focus-id="filter-lecture" class="button-large" style="--color: #808000;" x-data="FilterInput({&quot;id&quot;:&quot;filter-lecture&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Lecture&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;lecture&quot;,&quot;color&quot;:&quot;#808000&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-lecture" class="peer sr-only" value="lecture" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Lecture        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=lecture" tabindex="-1"></a>
+    </label>
+
+
+    <label  for="filter-workshop" data-focus-id="filter-workshop" class="button-large" style="--color: #ff00ff;" x-data="FilterInput({&quot;id&quot;:&quot;filter-workshop&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Workshop&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;workshop&quot;,&quot;color&quot;:&quot;#ff00ff&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-workshop" class="peer sr-only" value="workshop" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Workshop        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=workshop" tabindex="-1"></a>
+    </label>
+
+
+    <label  for="filter-concert" data-focus-id="filter-concert" class="button-large" style="--color: #8a00f4;" x-data="FilterInput({&quot;id&quot;:&quot;filter-concert&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Concert&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;concert&quot;,&quot;color&quot;:&quot;#8a00f4&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-concert" class="peer sr-only" value="concert" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Concert        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=concert" tabindex="-1"></a>
+    </label>
+
+
+    <label  for="filter-guided-tour" data-focus-id="filter-guided-tour" class="button-large" style="--color: #00ffff;" x-data="FilterInput({&quot;id&quot;:&quot;filter-guided-tour&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Guided Tour&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;guided-tour&quot;,&quot;color&quot;:&quot;#00ffff&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-guided-tour" class="peer sr-only" value="guided-tour" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Guided Tour        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=guided-tour" tabindex="-1"></a>
+    </label>
+
+
+    <label  for="filter-performance" data-focus-id="filter-performance" class="button-large" style="--color: #008080;" x-data="FilterInput({&quot;id&quot;:&quot;filter-performance&quot;,&quot;isActive&quot;:false,&quot;label&quot;:&quot;Performance&quot;,&quot;name&quot;:&quot;filter&quot;,&quot;value&quot;:&quot;performance&quot;,&quot;color&quot;:&quot;#008080&quot;})" x-bind="bindings">
+
+        <input  type="radio" name="filter" id="filter-performance" class="peer sr-only" value="performance" tabindex="-1" x-ref="input" x-on:input="onInput"></input>
+
+        <span  class="pointer-events-none">
+            Performance        </span>
+
+        <a  href="https://filter-munich.com/calendar/" class="hidden peer-checked:block" x-ref="clearLink" tabindex="-1">
+            <i x-feather:x></i>
+        </a>
+
+        <!-- tell swup to preload this option -->
+        <a  data-swup-preload aria-hidden href="https://filter-munich.com/calendar/?filter=performance" tabindex="-1"></a>
+    </label>
+
+                    
+
+<div  class="grid gap-2 sm:col-span-2" x-data="DateRangeInput({&quot;minDate&quot;:&quot;2026-03-27&quot;,&quot;maxDate&quot;:&quot;2026-09-18&quot;,&quot;fromDate&quot;:&quot;2026-03-27&quot;,&quot;toDate&quot;:&quot;2026-09-18&quot;,&quot;maxIndex&quot;:175,&quot;fromIndex&quot;:0,&quot;toIndex&quot;:175})" x-bind="bindings.root" x-cloak="visibility">
+
+    <div class="date-range-slider bg-gray w-full rounded-xl relative gap-1 select-none">
+        <div class="double-range-slider z-20 mix-blend-difference pointer-events-none">
+                            <input  type="range" data-focus-id="date-range-from" x-model.number.fill="fromIndex" x-bind="bindings.rangeInputs" max="175"></input>
+                            <input  type="range" data-focus-id="date-range-to" x-model.number.fill="toIndex" value="175" x-bind="bindings.rangeInputs" max="175"></input>
+                        <i class="block thumb-placeholder w-[var(--thumb-width)] h-full absolute top-0 left-0 pointer-events-none"></i>
+        </div>
+
+        <div class="label absolute h-full w-full z-10 inset-0 text-white mix-blend-difference flex gap-1 items-center justify-center">
+            <span x-text="getLabelText"></span>
+
+            <!-- resets the date range -->
+            <a  class="block" href="https://filter-munich.com/calendar/" x-show="isActive">
+                <i x-feather:x></i>
+            </a>
+        </div>
+
+        <i  class="block absolute z-0 inset-0 rounded-xl h-full bg-black pointer-events-none" x-bind="bindings.track"></i>
+    </div>
+
+    <!-- switch between 'flex' and 'hidden' to show/hide -->
+    <div class="form-controls hidden w-full gap-2 bg-gray p-2 rounded-xl items-center justify-center">
+                    <label  for="date--from" class="flex-1 flex">
+                <input  class="rounded-xl p-2 px-4 flex-1" type="date" id="date--from" name="from" value="2026-03-27" min="2026-03-27" max="2026-09-18" x-model.fill="fromIsoDate"></input>
+            </label>
+                    <label  for="date--to" class="flex-1 flex">
+                <input  class="rounded-xl p-2 px-4 flex-1" type="date" id="date--to" name="to" value="2026-09-18" min="2026-03-27" max="2026-09-18" x-model.fill="toIsoDate"></input>
+            </label>
+                <input type="submit" class="block flex-none cursor-pointer rounded-xl p-2 px-4 bg-black text-white"></input>
+    </div>
+
+</div>
+
+                
+            </form>
+
+
+            <!-- <div class="padded flex flex-1 items-center justify-around"> -->
+            <div  id="filter-nav_footer" class="padded flex py-4 items-center justify-center gap-4">
+                <a  class="button-large bg-transparent" style="--color: white;" href="https://filter-munich.com/calendar/" data-disabled tabindex="-1">
+                    <span>Clear</span>
+                </a>
+
+                <button  class="button-large bg-transparent" style="--color: white;" x-on:click="onShowResultsClick">
+                    <span>
+                        Show                    </span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div><!-- /#filter-nav-->
+</nav>
+    
+<nav  id="meta-nav" x-show="showMetaNav" x-transition:enter.opacity x-transition:leave.opacity.duration.150ms x-trap.noscroll.inert="showMetaNav" x-on:keydown.escape.window="showMetaNav = false" x-effect="showMetaNav &amp;&amp; $nextTick(() =&gt; { $el.scrollTop = 0 })" class="fixed inset-0 xl:right-[50%] bg-white z-30 flex flex-col overflow-y-auto" style="display: none;">
+
+    <div class="header" id="meta-nav-header">
+
+        
+<!-- toggle:filter-nav -->
+
+    <button  type="button" x-on:click="toggleFilterNav" class="cursor-pointer flex gap-1.5 items-center">
+        Filter <span  class="relative bg-gray rounded-md px-[0.3rem] h-[1.2rem] flex items-center" aria-hidden="true">
+    <span  x-text="dots.textContent" x-cloak="visibility" class="absolute h-2.5 leading-[0] top-[0.34em]"></span>
+    <span  class="invisible">...</span>
+</span>
+    </button>
+
+
+        <button  class="absolute right-1.5" x-on:click="toggleMetaNav">
+            <i x-feather:x></i>
+        </button>
+
+    </div>
+
+    <nav  x-on:click="toggleMetaNav" x-show="showMetaNav" x-transition>
+        <ul  class="padded grid gap-1">
+                            <li>
+                    <a class="button-large" style="--color: #E7E7E7;" href="https://filter-munich.com/about/">About</a>                </li>
+                            <li>
+                    <a class="button-large" style="--color: #E7E7E7;" href="https://www.instagram.com/filter_munich/" target="_blank">Instagram</a>                </li>
+                            <li>
+                    <a class="button-large" style="--color: #E7E7E7;" href="https://filter-munich.com/newsletter/">Newsletter</a>                </li>
+                            <li>
+                    <a class="button-large" style="--color: #E7E7E7;" href="https://filter-munich.com/imprint/">Imprint</a>                </li>
+                            <li>
+                    <a class="button-large" style="--color: #E7E7E7;" href="https://filter-munich.com/privacy/">Privacy</a>                </li>
+                    </ul>
+    </nav>
+
+
+</nav>
+
+    <div  class="main_body flex-1 flex flex-col transition-opacity w-full" :class="{&#039;opacity-0&#039;: showFilterNav || showMetaNav}">
+
+            
+
+<h1  class="p-2 sr-only" data-swup-morph="page-title" id="page-title">
+    Calendar</h1>
+
+
+<div  id="archive-list" x-data="ArchiveList({&quot;isFiltered&quot;:false})" x-bind="bindings" data-swup-fragment-url="https://filter-munich.com/calendar/" class="swup-transition-main flex-1 flex flex-col">
+
+    <div  class="transition-opacity flex-1 flex flex-col relative" :class="{&#039;opacity-0&#039;: isDetailOnMobile}">
+
+
+        
+                            <div class="mt-9">
+                        
+<div  class="block--text max-w-2xl">
+
+    
+    <div class="padded">
+        
+<div class="text">
+    <p>Filter is the online calendar for contemporary art events in Munich. Here you can find all events in chronological order.</p>
+</div>
+    </div>
+
+</div>
+                </div>
+            
+            
+            <ul  class="padded space-y-16 mt-9 group records" id="records--event" x-merge="append">
+                <li class="record">
+<div class="text-center mb-8">Today, March 27</div>
+<ul class="list-none space-y-10">
+            <li class="event-teaser">
+    <a  class="block space-y-0.5 hover:text-gray-dark transition-colors" href="https://filter-munich.com/event/frank-sturmer/">
+        <div><span class="sr-only">Artists: </span>Frank Stürmer</div>
+        <div class="text-gray-dark"><span class="sr-only">Title: </span>Lume</div>
+        <div><span class="sr-only">Where: </span>GALERIE CHRISTINE MAYER</div>
+        <div><span class="sr-only">When: </span>18:00</div>
+        
+<ul class="flex">
+            <li  class="flex items-center">
+            <span  style="color: #0000ff;">
+                Opening            </span>
+
+        </li>
+    </ul>
+    </a>
+</li>
+            <li class="event-teaser">
+    <a  class="block space-y-0.5 hover:text-gray-dark transition-colors" href="https://filter-munich.com/event/tune-angel-bat-dawid/">
+        <div><span class="sr-only">Artists: </span></div>
+        <div class="text-gray-dark"><span class="sr-only">Title: </span>TUNE. Angel Bat Dawid</div>
+        <div><span class="sr-only">Where: </span>Haus der Kunst</div>
+        <div><span class="sr-only">When: </span>20:00</div>
+        
+<ul class="flex">
+            <li  class="flex items-center">
+            <span  style="color: #8a00f4;">
+                Concert            </span>
+
+        </li>
+    </ul>
+    </a>
+</li>
+    </ul>
+</li>
+<li  data-sponsors-in-list class="record xl:hidden">
+    <ul  class="grid gap-2">
+        
+        <li  data-sponsor-row>
+
+            <ul  class="grid gap-2">
+
+                                    <li>
+                        <a  href="https://www.emilfrey.de/avalon-premium-cars/muenchen?srsltid=AfmBOopyNABe5Qfki7kiU07mgr4KUzVdpF0CRzKKf3hABdCzNdsnxCXn" class="block rounded-xl overflow-hidden" target="_blank">
+                            <figure class="image-figure">
+    <div  class="image orientation--landscape type--jpeg" data-image-id="331665" style="--ratio: 1.88304623753; --object-fit: cover; --focus-left: 50%; --focus-top: 50%;">
+
+                    <div class="mediabox">
+        
+        <img alt=""  class="media lazyload is-lazy" data-srcset="https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-1000x531.jpg 1000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-2000x1062.jpg 2000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-188x100.jpg 188w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-768x408.jpg 768w" data-parent-fit="width" data-sizes="auto">
+<noscript><img alt=""  srcset="https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-1000x531.jpg 1000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-2000x1062.jpg 2000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-188x100.jpg 188w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-768x408.jpg 768w" width="2077" height="1103" class="media"></noscript>
+
+        
+                    </div>
+            </div>
+
+        
+
+</figure>
+                            </a>
+                    </li>
+                
+            </ul>
+
+        </li>
+
+    </ul>
+</li>
+
+                    <li class="record">
+<div class="text-center mb-8">Tomorrow, March 28</div>
+<ul class="list-none space-y-10">
+            <li class="event-teaser">
+    <a  class="block space-y-0.5 hover:text-gray-dark transition-colors" href="https://filter-munich.com/event/bergson-gallery-guided-tour/">
+        <div><span class="sr-only">Artists: </span>Olaf Otto Becker, Andreas Greiner, Kathrin Linkersdorff, Maximilian Prüfer, Tamiko Thiel, Olga Golos, Lennart&nbsp;Lahuis</div>
+        <div class="text-gray-dark"><span class="sr-only">Title: </span>Bergson Gallery Guided Tour</div>
+        <div><span class="sr-only">Where: </span>Bergson Kunstkraftwerk</div>
+        <div><span class="sr-only">When: </span>16:00</div>
+        
+<ul class="flex">
+            <li  class="flex items-center">
+            <span  style="color: #00ddd6;">
+                Guided Tour            </span>
+
+        </li>
+    </ul>
+    </a>
+</li>
+            <li class="event-teaser">
+    <a  class="block space-y-0.5 hover:text-gray-dark transition-colors" href="https://filter-munich.com/event/tune-angel-bat-dawid-artist-talk/">
+        <div><span class="sr-only">Artists: </span></div>
+        <div class="text-gray-dark"><span class="sr-only">Title: </span>TUNE. Angel Bat Dawid. Artist Talk</div>
+        <div><span class="sr-only">Where: </span>Haus der Kunst</div>
+        <div><span class="sr-only">When: </span>18:00</div>
+        
+<ul class="flex">
+            <li  class="flex items-center">
+            <span  style="color: #ceb900;">
+                Artist Talk            </span>
+
+        </li>
+    </ul>
+    </a>
+</li>
+            <li class="event-teaser">
+    <a  class="block space-y-0.5 hover:text-gray-dark transition-colors" href="https://filter-munich.com/event/tune-angel-bat-dawid-2/">
+        <div><span class="sr-only">Artists: </span></div>
+        <div class="text-gray-dark"><span class="sr-only">Title: </span>TUNE. Angel Bat Dawid</div>
+        <div><span class="sr-only">Where: </span>Haus der Kunst</div>
+        <div><span class="sr-only">When: </span>20:00</div>
+        
+<ul class="flex">
+            <li  class="flex items-center">
+            <span  style="color: #8a00f4;">
+                Concert            </span>
+
+        </li>
+    </ul>
+    </a>
+</li>
+    </ul>
+</li>
+                    
+                
+            </ul>
+
+            
+
+    <!-- @see https://alpine-ajax.js.org/reference/#x-sync -->
+    <div  role="status" aria-live="polite" class="sr-only" id="status--event">
+        <div  x-data x-init="$dispatch(&quot;pagination:appended&quot;)">
+            New content was appended!
+        </div>
+    </div>
+
+    <div  id="pagination--event" class="p-4 pt-7 pb-24 mt-auto xl:pb-4">
+
+                    <div  class="flex items-center justify-center gap-1" x-cloak x-data="Pagination({&quot;isFirstPage&quot;:true,&quot;isLastPage&quot;:false,&quot;postType&quot;:&quot;event&quot;,&quot;nextURL&quot;:&quot;https:\/\/filter-munich.com\/calendar\/?paged=2&quot;,&quot;previousURL&quot;:null,&quot;infinite&quot;:true})" x-intersect.margin.100%="$ajax(&#039;https://filter-munich.com/calendar/?paged=2&#039;, { target: &#039;pagination--event records--event status--event&#039; })" x-on:ajax:success="onLoad">
+                <i data-spinner aria-hidden="true"></i>
+                <span class="sr-only">
+                    Loading more...                </span>
+            </div>
+
+        
+    </div>
+
+<!-- the default UI -->
+    <ul  class="p-2 list-none flex gap justify-between group-[.js]/root:sr-only focus-within:!not-sr-only">
+                    <li  class="ms-auto">
+                <a  class="underline flex half-gap items-center" data-direction="next" href="https://filter-munich.com/calendar/?paged=2" data-no-swup tabindex="-1">
+                                        Next Page                                            <i x-feather:arrow-right aria-hidden="true"></i>
+                                    </a>
+            </li>
+            </ul>
+
+        
+
+        
+    </div>
+
+</div>
+
+    </div>
+
+    </div>
+
+
+                                    <i  aria-hidden class="hidden xl:block fixed top-0 left-1/2 z-50 h-dvh border-s border-s-gray-transparent"></i>
+                    <div  id="sponsors" class="hidden xl:block p-4 fixed inset-0 left-1/2 overflow-y-auto z-0 overscroll-contain transition-opacity no-scrollbars" :class="{&#039;opacity-0&#039;: hasDetail}">
+    <ul  class="grid gap-2">
+        
+        <li  data-sponsor-row>
+
+            <ul  class="grid gap-2">
+
+                                    <li>
+                        <a  href="https://www.emilfrey.de/avalon-premium-cars/muenchen?srsltid=AfmBOopyNABe5Qfki7kiU07mgr4KUzVdpF0CRzKKf3hABdCzNdsnxCXn" class="block rounded-xl overflow-hidden" target="_blank">
+                            <figure class="image-figure">
+    <div  class="image orientation--landscape type--jpeg" data-image-id="331665" style="--ratio: 1.88304623753; --object-fit: cover; --focus-left: 50%; --focus-top: 50%;">
+
+                    <div class="mediabox">
+        
+        <img alt=""  class="media lazyload is-lazy" data-srcset="https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-1000x531.jpg 1000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-2000x1062.jpg 2000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-188x100.jpg 188w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-768x408.jpg 768w" data-parent-fit="width" data-sizes="auto">
+<noscript><img alt=""  srcset="https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-1000x531.jpg 1000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-2000x1062.jpg 2000w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-188x100.jpg 188w, https://filter-munich.com/content/uploads/2025/06/Range_Rover_Avalon_Muenchen_sb_sm-768x408.jpg 768w" width="2077" height="1103" class="media"></noscript>
+
+        
+                    </div>
+            </div>
+
+        
+
+</figure>
+                            </a>
+                    </li>
+                
+            </ul>
+
+        </li>
+
+    
+        <li  data-sponsor-row>
+
+            <ul  class="grid gap-2 grid-cols-2">
+
+                                    <li>
+                        <a  href="https://www.muenchner-kammerspiele.de/de/programm/43226-2x241-titel-doppelt-so-gut-wie-martin-kippenberger" class="block rounded-xl overflow-hidden" target="_blank">
+                            <figure class="image-figure">
+    <div  class="image orientation--landscape type--gif" data-image-id="1079175" style="--ratio: 1; --object-fit: cover; --focus-left: 50%; --focus-top: 50%;">
+
+                    <div class="mediabox">
+        
+        <img alt=""  class="media lazyload is-lazy" data-srcset="https://filter-munich.com/content/uploads/2026/03/MK_Anzeige_Filter_RZ2.gif" data-parent-fit="width" data-sizes="auto">
+<noscript><img alt=""  srcset="https://filter-munich.com/content/uploads/2026/03/MK_Anzeige_Filter_RZ2.gif" width="1400" height="1400" class="media"></noscript>
+
+        
+                    </div>
+            </div>
+
+        
+
+</figure>
+                            </a>
+                    </li>
+                                    <li>
+                        <a  href="https://variousothers.com/" class="block rounded-xl overflow-hidden" target="_blank">
+                            <figure class="image-figure">
+    <div  class="image orientation--landscape type--gif" data-image-id="975573" style="--ratio: 1; --object-fit: cover; --focus-left: 50%; --focus-top: 50%;">
+
+                    <div class="mediabox">
+        
+        <img alt=""  class="media lazyload is-lazy" data-srcset="https://filter-munich.com/content/uploads/2026/01/Design-ohne-Titel-3.gif" data-parent-fit="width" data-sizes="auto">
+<noscript><img alt=""  srcset="https://filter-munich.com/content/uploads/2026/01/Design-ohne-Titel-3.gif" width="1400" height="1400" class="media"></noscript>
+
+        
+                    </div>
+            </div>
+
+        
+
+</figure>
+                            </a>
+                    </li>
+                
+            </ul>
+
+        </li>
+
+    </ul>
+</div>
+                            </div>
+
+                            <footer class="footer bg-white">
+                                    </footer>
+            
+        </div>
+
+    </div>
+
+    <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/core\/wp-*.php","\/core\/wp-admin\/*","\/content\/uploads\/*","\/content\/*","\/content\/plugins\/*","\/content\/themes\/site\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+</body>
+
+</html>
